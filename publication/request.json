@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "runNumber": 28,
-  "sourceCommit": "022346bfb8de89cb8cc76f5ecbfad8da9847590b",
+  "runNumber": 29,
+  "sourceCommit": "176770ee7276505eca28994a1a6a388d68984d20",
   "update": {
     "schemaVersion": 1,
     "packageName": "com.opennutritracker.ont.opennutritracker",
     "version": "2.8.10",
-    "versionCode": 1028,
+    "versionCode": 1029,
     "bytes": 43832873,
-    "sha256": "c253786da117ad6b55b8c56d3f05590776e0bbbdc70c77b31b017bb444b65039"
+    "sha256": "50413c38bb74608c65a086c0f087f2b088a7cbc4acf59d28e76b0c1ed0543f2b"
   },
-  "apkUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/1465222295/d7e7a24d-213f-4a00-86af-6785b163fcd2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-30T08%3A54%3A26Z&rscd=attachment%3B+filename%3Ddiet-diary.apk&rsct=application%2Fvnd.android.package-archive&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-30T07%3A54%3A25Z&ske=2026-11-30T08%3A54%3A26Z&sks=b&skv=2018-11-09&sig=a4KMs9LaNQ5qRvpIpj0%2F2gYeGXsG%2F1MACUlkj12%2BUQY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjAyNzA4MCwibmJmIjoxNzk2MDI1MjgwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lUgNpguy8VN4rSAoOBjMS9CDta2ZD9kZM-nDJ9F6doI&response-content-disposition=attachment%3B%20filename%3Ddiet-diary.apk&response-content-type=application%2Fvnd.android.package-archive",
+  "apkUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/1465222295/fe3d6bac-50fc-49c7-95e4-65b32e1a52a0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-30T10%3A29%3A59Z&rscd=attachment%3B+filename%3Ddiet-diary.apk&rsct=application%2Fvnd.android.package-archive&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-30T09%3A29%3A06Z&ske=2026-11-30T10%3A29%3A59Z&sks=b&skv=2018-11-09&sig=joq%2FeVsoAoUvlf1Khz0SB%2BRPUd9bNygzHJiStg0OTAE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjAzMjk1MywibmJmIjoxNzk2MDMxMTUzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.hJWdYn9mZA0SI2BihBo62KS8vV1h01TtksJy7H1v-Q8&response-content-disposition=attachment%3B%20filename%3Ddiet-diary.apk&response-content-type=application%2Fvnd.android.package-archive",
   "buildInfo": {
-    "apk_sha256": "c253786da117ad6b55b8c56d3f05590776e0bbbdc70c77b31b017bb444b65039",
+    "apk_sha256": "50413c38bb74608c65a086c0f087f2b088a7cbc4acf59d28e76b0c1ed0543f2b",
     "catalog_sha256": "f45db8f895a04cbeb20f87e8bb7ca5e95c5f1f3d2d386f758abe72b21dc81355",
     "food_count": 19546,
     "abis": [
